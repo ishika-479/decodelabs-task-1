@@ -1,0 +1,36 @@
+Order_ID,Customer_Name,Age,City,Product,Price,Quantity,Order_Date,Status
+ORD001,Aarav Shah,25.0,Mumbai,Laptop,45999.5,1.0,2024-01-15,Delivered
+ORD002,  priya mehta,30.0,DELHI,Phone,12999.999,2.0,15/02/2024,delivered
+ORD003,RAHUL KUMAR,,Bangalore,Tablet,8999.1,1.0,"March 3, 2024",PENDING
+ORD004,sneha patel,22.0,mumbai,Laptop,45999.5,,2024-04-10,Shipped
+ORD005,Amit Singh,35.0,BLR,Phone,12999.0,3.0,10-05-2024,delivered
+ORD006,DIVYA NAIR,28.0,Delhi,Headphones,1999.756,2.0,2024-06-20,Delivered
+ORD007,rohan gupta,,MUMBAI,Tablet,8999.1,1.0,2024/07/08,pending
+ORD002,priya mehta,30.0,delhi,Phone,12999.999,2.0,15/02/2024,delivered
+ORD009,,45.0,Bengaluru,Laptop,,1.0,2024-08-25,
+ORD010,Kavya Reddy,27.0,Chennai,Phone,12999.0,,Sep 5 2024,Shipped
+ORD011,ARJUN SHARMA,,CHENNAI,Headphones,1999.5,2.0,2024-10-12,DELIVERED
+ORD012,  neha joshi  ,33.0,  Pune  ,Tablet,8999.1,1.0,12/11/2024,Pending
+ORD013,Vikram Bose,29.0,pune,Laptop,45999.5,3.0,2024-12-01,shipped
+ORD005,Amit Singh,35.0,BLR,Phone,12999.0,3.0,10-05-2024,delivered
+ORD015,Pooja Iyer,31.0,Hyderabad,Headphones,1999.5,2.0,2024-01-18,Delivered
+ORD016,,26.0,HYDERABAD,Tablet,8999.0,1.0,18/02/2024,SHIPPED
+ORD017,Suresh Menon,,Kolkata,Laptop,45999.5,,2024-03-22,Pending
+ORD018,ANANYA DAS,24.0,kolkata,Phone,12999.0,2.0,"April 4, 2024",delivered
+ORD019,ravi verma,38.0,Mumbai,Tablet,8999.1,1.0,2024-05-30,Shipped
+ORD020,Meera Pillai,29.0,Chennai,Headphones,1999.5,3.0,2024-06-15,DELIVERED
+ORD021,karan malhotra,32,Delhi,Laptop,45999.5,1,2024/07/12,delivered
+ORD022,SHRUTI JAIN,,Mumbai,Phone,12999.999,2,"July 15, 2024",SHIPPED
+ORD023,Anil Kapoor,41,BLR,Tablet,8999.1,,2024-08-01,Pending
+ORD024,pooja sharma,29,pune,Headphones,1999.756,3,01/09/2024,delivered
+ORD025,RITESH YADAV,,CHENNAI,Laptop,45999.5,1,Sep 20 2024,DELIVERED
+ORD026,Sneha Gupta,27,Hyderabad,Phone,,2,2024-10-05,Shipped
+ORD027,,35,Kolkata,Tablet,8999.1,1,05-11-2024,pending
+ORD028,Harsh Verma,24,MUMBAI,Headphones,1999.5,2,2024/12/01,Delivered
+ORD029,Priya Nair,,Bengaluru,Laptop,45999.5,1,"December 10, 2024",shipped
+ORD030,arjun sharma,30,Chennai,Phone,12999.0,2,2025-01-08,delivered
+ORD022,SHRUTI JAIN,,mumbai,Phone,12999.999,2,"July 15, 2024",shipped
+ORD032,Neha Joshi,33,Pune,Tablet,8999.1,1,12/11/2024,Pending
+ORD033,RAVI VERMA,38,Mumbai,Tablet,8999.1,1,2024-05-30,Shipped
+ORD034,divya nair,28,delhi,Headphones,1999.756,2,2024-06-20,delivered
+ORD035,Kunal Arora,,BLR,Laptop,45999.5,,2025/02/15,PENDING

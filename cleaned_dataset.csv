@@ -1,0 +1,33 @@
+Order_ID,Customer_Name,Age,City,Product,Price,Quantity,Order_Date,Status
+ORD001,Aarav Shah,25,Mumbai,Laptop,45999.5,1,2024-01-15,Delivered
+ORD002,Priya Mehta,30,Delhi,Phone,13000.0,2,,Delivered
+ORD003,Rahul Kumar,30,Bangalore,Tablet,8999.1,1,,Pending
+ORD004,Sneha Patel,22,Mumbai,Laptop,45999.5,2,2024-04-10,Shipped
+ORD005,Amit Singh,35,Bengaluru,Phone,12999.0,3,,Delivered
+ORD006,Divya Nair,28,Delhi,Headphones,1999.76,2,2024-06-20,Delivered
+ORD007,Rohan Gupta,30,Mumbai,Tablet,8999.1,1,,Pending
+ORD009,Unknown,45,Bengaluru,Laptop,12999.0,1,2024-08-25,
+ORD010,Kavya Reddy,27,Chennai,Phone,12999.0,2,,Shipped
+ORD011,Arjun Sharma,30,Chennai,Headphones,1999.5,2,2024-10-12,Delivered
+ORD012,Neha Joshi,33,Pune,Tablet,8999.1,1,,Pending
+ORD013,Vikram Bose,29,Pune,Laptop,45999.5,3,2024-12-01,Shipped
+ORD015,Pooja Iyer,31,Hyderabad,Headphones,1999.5,2,2024-01-18,Delivered
+ORD016,Unknown,26,Hyderabad,Tablet,8999.0,1,,Shipped
+ORD017,Suresh Menon,30,Kolkata,Laptop,45999.5,2,2024-03-22,Pending
+ORD018,Ananya Das,24,Kolkata,Phone,12999.0,2,,Delivered
+ORD019,Ravi Verma,38,Mumbai,Tablet,8999.1,1,2024-05-30,Shipped
+ORD020,Meera Pillai,29,Chennai,Headphones,1999.5,3,2024-06-15,Delivered
+ORD021,Karan Malhotra,32,Delhi,Laptop,45999.5,1,,Delivered
+ORD022,Shruti Jain,30,Mumbai,Phone,13000.0,2,,Shipped
+ORD023,Anil Kapoor,41,Bengaluru,Tablet,8999.1,2,2024-08-01,Pending
+ORD024,Pooja Sharma,29,Pune,Headphones,1999.76,3,,Delivered
+ORD025,Ritesh Yadav,30,Chennai,Laptop,45999.5,1,,Delivered
+ORD026,Sneha Gupta,27,Hyderabad,Phone,12999.0,2,2024-10-05,Shipped
+ORD027,Unknown,35,Kolkata,Tablet,8999.1,1,,Pending
+ORD028,Harsh Verma,24,Mumbai,Headphones,1999.5,2,,Delivered
+ORD029,Priya Nair,30,Bengaluru,Laptop,45999.5,1,,Shipped
+ORD030,Arjun Sharma,30,Chennai,Phone,12999.0,2,2025-01-08,Delivered
+ORD032,Neha Joshi,33,Pune,Tablet,8999.1,1,,Pending
+ORD033,Ravi Verma,38,Mumbai,Tablet,8999.1,1,2024-05-30,Shipped
+ORD034,Divya Nair,28,Delhi,Headphones,1999.76,2,2024-06-20,Delivered
+ORD035,Kunal Arora,30,Bengaluru,Laptop,45999.5,2,,Pending

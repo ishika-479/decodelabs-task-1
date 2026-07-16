@@ -1,0 +1,7 @@
+Change_ID,Description
+CR001,Filled missing Customer Names
+CR002,Filled missing Age values using Median
+CR003,Filled missing Price values using Median
+CR004,Filled missing Quantity values using Median
+CR005,Removed Duplicate Order IDs
+CR006,"Standardized Date, City and Status formats"
